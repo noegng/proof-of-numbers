@@ -1,6 +1,6 @@
 # Snapshot history
 
-Raw snapshots committed: 16. THESIS.md is written from `2026-11-13`;
+Raw snapshots committed: 17. THESIS.md is written from `2026-11-13`;
 the conditions under which it is dropped are evaluated again on every later snapshot.
 
 | Snapshot | Data to | Intents volume 30 d | Fees 30 d | Captured 30 d | Cover of net issuance 90 d | Wallets / reported 90 d | Tx per day | Price | Kill conditions | Predictions |
@@ -21,6 +21,7 @@ the conditions under which it is dropped are evaluated again on every later snap
 | 2026-11-26 | 2026-11-25 | $4.305B | $7.996M | $1.702M | 18.5% | 0.99x | 705,632 | $2.89 | all 5 hold | P1 pending, P2 pending, P3 pending, P4 pending |
 | 2026-11-27 | 2026-11-26 | $4.288B | $8.004M | $1.659M | 18.6% | 0.99x | 705,771 | $3.05 | all 5 hold | P1 pending, P2 pending, P3 pending, P4 pending |
 | 2026-11-28 | 2026-11-27 | $4.305B | $8.090M | $1.640M | 18.5% | 0.99x | 709,916 | $3.05 | all 5 hold | P1 pending, P2 pending, P3 pending, P4 pending |
+| 2026-11-29 | 2026-11-28 | $4.243B | $8.033M | $1.578M | 18.5% | 0.99x | 705,844 | $3.02 | all 5 hold | P1 pending, P2 pending, P3 pending, P4 pending |
 
 ## Past values changed by the source between snapshots
 
@@ -73,3 +74,6 @@ Days present in both snapshots whose value differs. A thesis that quotes a 30-da
 | 2026-11-27 | 2026-11-28 | llama_intents_volume | 717 | 0 | $39.780B | $39.780B | none |
 | 2026-11-27 | 2026-11-28 | llama_intents_fees | 566 | 2 | $65.244M | $65.243M | 2026-11-26: 166,880 to 166,816; 2026-11-25: 310,406 to 310,407 |
 | 2026-11-27 | 2026-11-28 | llama_intents_revenue | 566 | 1 | $10.670M | $10.669M | 2026-11-26: 34,724 to 34,094 |
+| 2026-11-28 | 2026-11-29 | llama_intents_volume | 718 | 0 | $39.909B | $39.909B | none |
+| 2026-11-28 | 2026-11-29 | llama_intents_fees | 567 | 1 | $65.475M | $65.474M | 2026-11-27: 231,043 to 230,965 |
+| 2026-11-28 | 2026-11-29 | llama_intents_revenue | 567 | 1 | $10.709M | $10.709M | 2026-11-27: 39,325 to 39,995 |
