@@ -1,0 +1,272 @@
+[
+ {
+  "day": 1759881600,
+  "height": 167330236,
+  "wallets": {
+   "fefundsadmin.sputnik-dao.near": {
+    "near": "6000063769992204900000000",
+    "wnear": "0"
+   },
+   "1csfundsadmin.sputnik-dao.near": {
+    "near": "6000066260532140000000000",
+    "wnear": "0"
+   },
+   "buybacks.multisignature.near": {
+    "near": null,
+    "wnear": "0"
+   }
+  }
+ },
+ {
+  "day": 1762473600,
+  "height": 171546781,
+  "wallets": {
+   "fefundsadmin.sputnik-dao.near": {
+    "near": "6000063769992204900000000",
+    "wnear": "0"
+   },
+   "1csfundsadmin.sputnik-dao.near": {
+    "near": "6000066260532140000000000",
+    "wnear": "0"
+   },
+   "buybacks.multisignature.near": {
+    "near": null,
+    "wnear": "0"
+   }
+  }
+ },
+ {
+  "day": 1765065600,
+  "height": 175746860,
+  "wallets": {
+   "fefundsadmin.sputnik-dao.near": {
+    "near": "427518101488555603057299999996",
+    "wnear": "0"
+   },
+   "1csfundsadmin.sputnik-dao.near": {
+    "near": "6000066260532140000000000",
+    "wnear": "0"
+   },
+   "buybacks.multisignature.near": {
+    "near": null,
+    "wnear": "0"
+   }
+  }
+ },
+ {
+  "day": 1767657600,
+  "height": 179904573,
+  "wallets": {
+   "fefundsadmin.sputnik-dao.near": {
+    "near": "427518101723918511474899999995",
+    "wnear": "0"
+   },
+   "1csfundsadmin.sputnik-dao.near": {
+    "near": "6000066260532140000000000",
+    "wnear": "0"
+   },
+   "buybacks.multisignature.near": {
+    "near": null,
+    "wnear": "0"
+   }
+  }
+ },
+ {
+  "day": 1770249600,
+  "height": 184150298,
+  "wallets": {
+   "fefundsadmin.sputnik-dao.near": {
+    "near": "861521947664125357377199999991",
+    "wnear": "0"
+   },
+   "1csfundsadmin.sputnik-dao.near": {
+    "near": "25444808564958946811921901915",
+    "wnear": "0"
+   },
+   "buybacks.multisignature.near": {
+    "near": null,
+    "wnear": "0"
+   }
+  }
+ },
+ {
+  "day": 1772841600,
+  "height": 188423782,
+  "wallets": {
+   "fefundsadmin.sputnik-dao.near": {
+    "near": "1040973483832458490892699999989",
+    "wnear": "0"
+   },
+   "1csfundsadmin.sputnik-dao.near": {
+    "near": "223632153495298590139074984046",
+    "wnear": "0"
+   },
+   "buybacks.multisignature.near": {
+    "near": null,
+    "wnear": "0"
+   }
+  }
+ },
+ {
+  "day": 1775433600,
+  "height": 192734866,
+  "wallets": {
+   "fefundsadmin.sputnik-dao.near": {
+    "near": "1270362836891798142157799999985",
+    "wnear": "0"
+   },
+   "1csfundsadmin.sputnik-dao.near": {
+    "near": "435087181516381860571896099679",
+    "wnear": "0"
+   },
+   "buybacks.multisignature.near": {
+    "near": "39998442762078857400000000",
+    "wnear": "0"
+   }
+  }
+ },
+ {
+  "day": 1778025600,
+  "height": 197064160,
+  "wallets": {
+   "fefundsadmin.sputnik-dao.near": {
+    "near": "1286667086602477239593159335320",
+    "wnear": "0"
+   },
+   "1csfundsadmin.sputnik-dao.near": {
+    "near": "510072904032798053678585595843",
+    "wnear": "0"
+   },
+   "buybacks.multisignature.near": {
+    "near": "72241663317270564759202547564",
+    "wnear": "0"
+   }
+  }
+ },
+ {
+  "day": 1780617600,
+  "height": 201346115,
+  "wallets": {
+   "fefundsadmin.sputnik-dao.near": {
+    "near": "1387843064448318070621697248940",
+    "wnear": "0"
+   },
+   "1csfundsadmin.sputnik-dao.near": {
+    "near": "510072904032798053678585595843",
+    "wnear": "0"
+   },
+   "buybacks.multisignature.near": {
+    "near": "301979079978018479921040834141",
+    "wnear": "0"
+   }
+  }
+ },
+ {
+  "day": 1783209600,
+  "height": 205586099,
+  "wallets": {
+   "fefundsadmin.sputnik-dao.near": {
+    "near": "1451104842255729034826336366221",
+    "wnear": "0"
+   },
+   "1csfundsadmin.sputnik-dao.near": {
+    "near": "510072904032798053678585595843",
+    "wnear": "0"
+   },
+   "buybacks.multisignature.near": {
+    "near": "506850294681717600650426462072",
+    "wnear": "0"
+   }
+  }
+ },
+ {
+  "day": 1785801600,
+  "height": 209815418,
+  "wallets": {
+   "fefundsadmin.sputnik-dao.near": {
+    "near": "1527190535668493016946791379820",
+    "wnear": "0"
+   },
+   "1csfundsadmin.sputnik-dao.near": {
+    "near": "502798938526000132848385595843",
+    "wnear": "0"
+   },
+   "buybacks.multisignature.near": {
+    "near": "676054644510169891606309537393",
+    "wnear": "0"
+   }
+  }
+ },
+ {
+  "day": 1788393600,
+  "height": 214037254,
+  "wallets": {
+   "fefundsadmin.sputnik-dao.near": {
+    "near": "1657063865298031212843025888597",
+    "wnear": "0"
+   },
+   "1csfundsadmin.sputnik-dao.near": {
+    "near": "502799250587267826548485595843",
+    "wnear": "0"
+   },
+   "buybacks.multisignature.near": {
+    "near": "961643540546990206788246793724",
+    "wnear": "0"
+   }
+  }
+ },
+ {
+  "day": 1790985600,
+  "height": 218273403,
+  "wallets": {
+   "fefundsadmin.sputnik-dao.near": {
+    "near": "1818008649290410945706618778749",
+    "wnear": "0"
+   },
+   "1csfundsadmin.sputnik-dao.near": {
+    "near": "270875891412420848813311023",
+    "wnear": "0"
+   },
+   "buybacks.multisignature.near": {
+    "near": "1865758660764386889736470177094",
+    "wnear": "0"
+   }
+  }
+ },
+ {
+  "day": 1793577600,
+  "height": 222641210,
+  "wallets": {
+   "fefundsadmin.sputnik-dao.near": {
+    "near": "1965356683093048747121045177375",
+    "wnear": "0"
+   },
+   "1csfundsadmin.sputnik-dao.near": {
+    "near": "270875891412420848813311023",
+    "wnear": "0"
+   },
+   "buybacks.multisignature.near": {
+    "near": "2150197476174271458279287285005",
+    "wnear": "0"
+   }
+  }
+ },
+ {
+  "day": 1796169600,
+  "height": 227136246,
+  "wallets": {
+   "fefundsadmin.sputnik-dao.near": {
+    "near": "2084057217559478433982500010739",
+    "wnear": "0"
+   },
+   "1csfundsadmin.sputnik-dao.near": {
+    "near": "270875891412420848813311023",
+    "wnear": "0"
+   },
+   "buybacks.multisignature.near": {
+    "near": "2511015376350754802301710280370",
+    "wnear": "0"
+   }
+  }
+ }
+]
