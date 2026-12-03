@@ -1,0 +1,91 @@
+{
+ "snapshot": "2026-12-03",
+ "fetched_at": "2026-12-03T17:03:12+00:00",
+ "files": {
+  "llama_intents_volume": {
+   "url": "https://api.llama.fi/summary/dexs/near-intents",
+   "sha256": "d5d843019651617a9678d32b6b9d9a911e400106cc4598c8c5c43df27dccdbb0",
+   "bytes": 52092
+  },
+  "llama_intents_fees": {
+   "url": "https://api.llama.fi/summary/fees/near-intents?dataType=dailyFees",
+   "sha256": "9ef702ddf4f5c6f4641ef00b49d0a0e8c5d95008071ba72a1a09021227184735",
+   "bytes": 40464
+  },
+  "llama_intents_revenue": {
+   "url": "https://api.llama.fi/summary/fees/near-intents?dataType=dailyRevenue",
+   "sha256": "3f124b537bd03baceea8e01fc5c14431604f50928650cc225ee7c6df95a30b1b",
+   "bytes": 38001
+  },
+  "llama_intents_holders_revenue": {
+   "url": "https://api.llama.fi/summary/fees/near-intents?dataType=dailyHoldersRevenue",
+   "sha256": "e6c6f49d7e472e028662c4e8364d6e751686f6d81676d562b3459b266b2a7d9e",
+   "bytes": 37805
+  },
+  "llama_near_dexs": {
+   "url": "https://api.llama.fi/overview/dexs/near?excludeTotalDataChartBreakdown=true",
+   "sha256": "f636b555c1e56f9f681e3608f3c0a6ce07a8f5b7dd23e10644874fa90d00b930",
+   "bytes": 55961
+  },
+  "nearblocks_block_stats": {
+   "url": "https://api.nearblocks.io/v3/block-stats",
+   "sha256": "d2311a410fff87bb636ab90f37a1e3b85f90d5f90ebca91bcec544eafc351cdc",
+   "bytes": 557378
+  },
+  "nearblocks_txn_stats": {
+   "url": "https://api.nearblocks.io/v3/txn-stats",
+   "sha256": "37f125e55cd78a0f2de7468b7491a11dd53a7e5578cf991d2eba4fef6e90e7fd",
+   "bytes": 333271
+  },
+  "nearblocks_address_stats": {
+   "url": "https://api.nearblocks.io/v3/address-stats",
+   "sha256": "ca0751e5b5f50f0b46a0f16a8076455ee4cfa63ec38b38195c816806e2c5ab2c",
+   "bytes": 299270
+  },
+  "nearblocks_price_stats": {
+   "url": "https://api.nearblocks.io/v3/price-stats",
+   "sha256": "24846081771319a63485404127c85da8e3fa901c82f5b2765dbc108f2cf4ef7b",
+   "bytes": 259734
+  },
+  "rpc_supply": {
+   "url": "https://archival-rpc.mainnet.fastnear.com",
+   "method": "block",
+   "note": "header.total_supply of the first block of each sampled UTC day",
+   "sha256": "9aeabee7fab3c12ae1a858711b6336ca09c643212628674c0a13d0bc926d1e65",
+   "bytes": 3002
+  },
+  "rpc_validators": {
+   "url": "https://rpc.mainnet.fastnear.com",
+   "body": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "method": "validators",
+    "params": [
+     null
+    ]
+   },
+   "sha256": "e0640d6d05f979db812af7ce323735f280911fe86c1e82b0ead4eaf555a602b3",
+   "bytes": 364072
+  },
+  "rpc_protocol_config": {
+   "url": "https://rpc.mainnet.fastnear.com",
+   "body": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "method": "EXPERIMENTAL_protocol_config",
+    "params": {
+     "finality": "final"
+    }
+   },
+   "sha256": "27e5926843f8c4615abc45eb9459633eb4598710973c65fc169a35b8b78d0860",
+   "bytes": 9648
+  },
+  "rpc_revenue_wallets": {
+   "url": "https://archival-rpc.mainnet.fastnear.com",
+   "method": "query view_account + wrap.near ft_balance_of",
+   "note": "balances at the same blocks as rpc_supply",
+   "sha256": "a60858f70cef6f86450c2f6a66401044c1f1eedf664da543c935c7f07424290c",
+   "bytes": 5657
+  }
+ }
+}
