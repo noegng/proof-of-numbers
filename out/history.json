@@ -480,6 +480,30 @@
     "P3": "PENDING",
     "P4": "PENDING"
    }
+  },
+  {
+   "snapshot": "2026-12-05",
+   "asof": "2026-12-04",
+   "metrics": {
+    "intents_volume_30d": 4704274492.0,
+    "intents_fees_30d": 9806756.0,
+    "intents_revenue_30d": 1845410.0,
+    "wallet_growth_cover_of_net_issuance_pct_90d": 18.90997648185969,
+    "wallet_growth_over_defillama_revenue_90d": 0.9917276116414334,
+    "tx_per_day_30d": 744120.1,
+    "price_usd": 3.49372069
+   },
+   "checks": {
+    "K1": "HOLDS",
+    "K2": "HOLDS",
+    "K3": "HOLDS",
+    "K4": "HOLDS",
+    "K5": "HOLDS",
+    "P1": "PENDING",
+    "P2": "PENDING",
+    "P3": "PENDING",
+    "P4": "PENDING"
+   }
   }
  ],
  "restatements": [
@@ -1342,6 +1366,48 @@
      "day": "2026-12-02",
      "old": 67068.0,
      "new": 66317.0
+    }
+   ]
+  },
+  {
+   "older": "2026-12-04",
+   "newer": "2026-12-05",
+   "series": "llama_intents_volume",
+   "days_compared": 724,
+   "days_changed": 0,
+   "sum_old": 40933724149.0,
+   "sum_new": 40933724149.0,
+   "largest": []
+  },
+  {
+   "older": "2026-12-04",
+   "newer": "2026-12-05",
+   "series": "llama_intents_fees",
+   "days_compared": 573,
+   "days_changed": 1,
+   "sum_old": 67795745.98,
+   "sum_new": 67795172.98,
+   "largest": [
+    {
+     "day": "2026-12-03",
+     "old": 1260986.0,
+     "new": 1260413.0
+    }
+   ]
+  },
+  {
+   "older": "2026-12-04",
+   "newer": "2026-12-05",
+   "series": "llama_intents_revenue",
+   "days_compared": 573,
+   "days_changed": 1,
+   "sum_old": 11171865.05,
+   "sum_new": 11185679.05,
+   "largest": [
+    {
+     "day": "2026-12-03",
+     "old": 225821.0,
+     "new": 239635.0
     }
    ]
   }
